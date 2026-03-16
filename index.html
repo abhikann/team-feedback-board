@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Feedback Board</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Team Feedback Board</h1>
+      <p>Share your ideas, feedback, and vote on what matters to the team.</p>
+    </header>
+
+    <main>
+      <section class="post-section">
+        <form id="feedback-form">
+          <textarea id="feedback-input" placeholder="What's on your mind?" required></textarea>
+          <button type="submit" id="post-btn">Post Feedback</button>
+        </form>
+      </section>
+
+      <section class="board-section">
+        <h2>Recent Feedback</h2>
+        <div id="feedback-container" class="feedback-grid">
+          <!-- Feedback cards will be injected here by JS -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
